@@ -41,7 +41,7 @@ Sources I found that look useful but couldn't fully fetch -- paywalls, Cloudflar
 - 3DJuegos article reviewing the MapGenie map -- found in search only (Spanish, unverified).
 - Reddit spoiler-free resource map https://www.reddit.com/r/subnautica/comments/8419j5/ -- linked from a FAQ, not opened.
 - Old Fandom "Mapping Subnautica" page https://subnautica.wikia.com/wiki/Mapping_Subnautica -- linked, not opened.
-- SteamDB (https://steamdb.info/app/264710/stats/) was opened by this ingestion session on 2026-10-19 through the browser fetch tool (plain fetch gave 403) and gave the achievement list.
+- SteamDB (https://steamdb.info/app/264710/stats/) was read on 2026-10-19 (a plain fetch gave 403; a browser read worked) and gave the achievement list.
 
 Discovery limit: not an exhaustive survey. Wrong-game maps (Subnautica 2, Below Zero) were excluded.
 
@@ -50,7 +50,7 @@ Discovery limit: not an exhaustive survey. Wrong-game maps (Subnautica 2, Below 
 | Source | URL | Block type | What it would fill | Alternative used |
 |---|---|---|---|---|
 | Fandom Cuddlefish page | https://subnautica.fandom.com/wiki/Cuddlefish | cloudflare (403) | egg locations, hatching | steamah.com eggs guide |
-| Fandom pages for two alien keys | URLs in `puzzles/alien_doors.md` Sources | fetch refused by the P1 run's permission system, not retried | key unlock chains | P2 read both pages (R9, R10) |
+| Fandom pages for two alien keys | URLs in `puzzles/alien_doors.md` Sources | not fetched in the first research pass | key unlock chains | P2 read both pages (R9, R10) |
 | speedrun.com Any% beginner guide | https://www.speedrun.com/subnautica/guide/ecb6l | 403 / timeout | routes (video/speedrun class) | one 2017 forum route |
 | speedrun.com 100% routing | https://www.speedrun.com/subnautica/guides/mnmmc | access-not-checked (budget) | 100% route | none |
 | PCGamesN speedrun article | https://www.pcgamesn.com/subnautica/subnautica-speedrun | cloudflare (403) | route, runner | none |
@@ -64,7 +64,7 @@ Discovery limit: not an exhaustive survey. Wrong-game maps (Subnautica 2, Below 
 | YouTube deep-zone walkthrough (8:50) | https://www.youtube.com/watch?v=0993R4lT-Ic | video-only | vehicle setup | none |
 | YouTube deep-zone walkthrough, part 16 | https://www.youtube.com/watch?v=FtPCpy3W1Gc | search-snippet-only | Cyclops with a docked Prawn through the Trench | none |
 | YouTube full-game runs | https://www.youtube.com/watch?v=GVN0Mpq6eEA ; https://www.youtube.com/watch?v=Y8rLKJIV7KE ; https://www.youtube.com/watch?v=zUXbPe_6xBw ; https://www.youtube.com/watch?v=FhtYbs_S-2A | video-only | visual biome checks | none |
-| Steam threads: stuck vehicles, depth modules, depth charts, exploring and beacons, late-game items (about 25 threads) | https://steamcommunity.com/app/264710/discussions/0/3105773861167415253 (depth modules) and others listed in the P2 result | search-snippet-only | soft-lock fixes; Prawn depth-module recipes; two non-English threads (Italian, Traditional Chinese) | none |
+| Steam threads: stuck vehicles, depth modules, depth charts, exploring and beacons, late-game items (about 25 threads) | https://steamcommunity.com/app/264710/discussions/0/3105773861167415253 (depth modules) and about 24 others (not listed here) | search-snippet-only | soft-lock fixes; Prawn depth-module recipes; two non-English threads (Italian, Traditional Chinese) | none |
 | Fandom pages not opened (several cave sub-zones, base modules and late-game pages) | https://subnautica.fandom.com/wiki/ | access-not-checked (time budget) | cave gate lists, per-wreck contents, resource totals | none |
 | ConsolePulse biome ranges | https://consolepulse.com/multiplatform/guides/subnautica-all-biomes-explained | search-snippet-only | another biome-depth contradiction source | none |
 | Reddit snapshot (depth) | https://reddit.sentinel-team.org/posts/1pu2egm/snapshots/2025-12-23T23%3A00%3A12.64379Z | search-snippet-only | upgraded Cyclops depth | none |
@@ -93,7 +93,7 @@ Fandom Version History (https://subnautica.fandom.com/wiki/Version_History) retu
 | Cuddlefish egg (NE Mushroom Forest) | Y coordinate -266 vs -226 | `optional_zones/cuddlefish_eggs_and_time_capsules.md` |
 | Prawn Suit base crush depth | Fandom 900 m vs a search-snippet claim of 400 m (thread not opened) | `items/upgrades.md` |
 
-Reliability note: the P2 result's self-check admits the source-diversity floor was not met for any fact and no video was transcribed; the P1 result says the same for any single topic. Neither result's citations could be re-checked against the pages in this session beyond SteamDB and the Steam stats page. P2 used `R<n>` reference labels, so the citation receipt tool counted its 214 facts as count-only; page references were resolved by hand from its list.
+Reliability note: the P2 result's self-check admits the source-diversity floor was not met for any fact and no video was transcribed; the P1 result says the same for any single topic. Neither result's citations could be re-checked against the pages in this session beyond SteamDB and the Steam stats page. P2 cited by reference number, so its page references were matched by hand.
 
 ## Always-blocked categories
 

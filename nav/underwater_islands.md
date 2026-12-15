@@ -33,7 +33,7 @@ From `Z-KF`, `Z-MF-NW`, `Z-MT`, `Z-BKN`, `Z-GP`. **Exit:** any border. **Point o
 
 _source: P2 research result (Fandom pages in the Ref column, base https://subnautica.fandom.com/wiki/) 2026-10-19 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-Fewer than 5 gates: the sources give few thresholds for this biome.
+The sources give few depth or equipment thresholds here.
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-002.
 

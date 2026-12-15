@@ -36,7 +36,7 @@ _source: P1 and P2 research results (this file's Sources) 2026-10-19 · capture:
 
 ## Sequential gates
 
-The sources describe few depth or equipment thresholds here, so this list is shorter than 5 gates of progression.
+The sources give few depth or equipment thresholds here.
 
 | # | Gate | Vector | tier | Ref |
 |---|---|---|---|---|

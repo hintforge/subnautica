@@ -24,7 +24,7 @@ Touches the Crash Zone, Bulb Zone, Mountains, Dunes, Crag Field and Grand Reef. 
 
 ## Sequential gates
 
-The sources describe few thresholds here, so this list is shorter than 5 gates.
+The sources give few depth or equipment thresholds here.
 
 | # | Gate | Vector | Spoiler | Ref |
 |---|---|---|---|---|

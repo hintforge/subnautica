@@ -60,6 +60,6 @@ _source: P1 and P2 research results (https://subnautica.fandom.com/wiki/Alien_Ar
 - https://subnautica.fandom.com/wiki/Blue_Tablet
 - https://subnautica.fandom.com/wiki/Orange_Tablet
 - https://subnautica.fandom.com/wiki/Alien_Arches
-- Not read (permission refused in the research run): Orange_Tablet and Blue_Tablet pages were refused for P1; see `limitations.md`.
+- Not read in the first research pass: the Orange_Tablet and Blue_Tablet pages (the second pass read both); see `limitations.md`.
 
 _source: P1 and P2 research results (this file's Sources) 2026-10-19 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]

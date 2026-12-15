@@ -5,7 +5,7 @@
 **stub_source:** Steam (names via Gamesplanet Steam listing aggregator at Stage 0; confirmed on SteamDB 2026-10-19)
 **stub_fetched:** 2026-10-19
 **stub_count:** 17
-**live_recount:** 2026-10-19 -- SteamDB lists 17 achievements, all hidden, all 17 names match; the Steam stats page itself shows "17 hidden achievements" (names not shown there). Receipt: `research_briefs/achievement_completeness_check.md`.
+**live_recount:** 2026-10-19 -- SteamDB lists 17 achievements, all hidden, all 17 names match; the Steam stats page itself shows "17 hidden achievements" (names not shown there).
 **coverage:** 17 stubs / 17 resolved / 0 deferred / 0 unreachable
 
 ## Why this file exists
